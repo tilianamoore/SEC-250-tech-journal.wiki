@@ -15,6 +15,7 @@ On average a breach in the US costs 10 million+
 Risks are assessed using the patterns and data available.  
 The primary vulnerability in any system is going to be humans.  
 Humans are the strongest and weakest security links.  
+Multi factor authentication- a form of security verification which uses something you know something you are and something you have.  
 Every company implements security differently.  
 Encryption- a form of data protection that prevents someone without a key from reading the protected data.  
 Zero trust- give a user only the permissions required for them to complete their task.  
