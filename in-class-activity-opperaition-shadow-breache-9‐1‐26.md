@@ -5,7 +5,9 @@ Question 2 answer part one: [CVE-2021-41773](https://nvd.nist.gov/vuln/detail/cv
 <img width="358" height="66" alt="Screenshot 2026-08-31 104958" src="https://github.com/user-attachments/assets/a32c9558-db25-430a-9dac-a7fc134de85c" />
 
 Question 2 answer part two: [path traversal is](https://owasp.org/www-community/attacks/Path_Traversal) a type of attack that works by changing variables with file references.  
-Question 3 answer: t1190 is the mitre ID for exploit public facing  applications.  
+Question 3 answer: t1190 is the mitre ID for exploit public facing  applications. 
+<img width="288" height="432" alt="Screenshot 2026-08-31 104214" src="https://github.com/user-attachments/assets/fc25c534-43e1-4029-a290-734f393a2ac8" />
+ 
 Question 4 answer part one:    
 21 is running ftp  
 22 is running ssh  
@@ -14,12 +16,20 @@ Question 4 answer part one:
 443 is running apache  
 445 is running samba  
 3306 is running mysql  
-8080 is running http  
+8080 is running http
+<img width="535" height="562" alt="Screenshot 2026-08-31 105503" src="https://github.com/user-attachments/assets/0f4ea20d-5d31-4f86-abb1-23e171907eef" />
+  
 Question 4 answer part two: ssh or secure shell can run remote sessions.  
 Question 5 answer: credentials are first letter of name plus last name except for the   admin account.  
-Question 6answer Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc or Think-Collect-Practical-Best-Gift     
+<img width="486" height="321" alt="Screenshot 2026-08-31 100203" src="https://github.com/user-attachments/assets/2b59d194-129e-4732-b1af-25dc02a9482f" />
+
+Question 6 answer Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc or Think-Collect-Practical-Best-Gift    
+<img width="460" height="595" alt="Screenshot 2026-08-31 105714" src="https://github.com/user-attachments/assets/3a834199-dcab-4083-aad7-1992b9f2a5e6" />
+ 
 Question 7 answer:  I found restricted_bin which held a few simple terminal commands     
 Reflection 
+<img width="584" height="317" alt="Screenshot 2026-08-31 110838" src="https://github.com/user-attachments/assets/449c3280-6c65-47c0-a57c-d1068c893345" />
+
 1. Describe the complete attack path you took from initial reconnaissance to gaining SSH access. What were the critical steps?  
 During the initial reconnaissance phase information about the server employee contacts and names were discovered using OSINT  techniques.  Once the employee information was obtained the Github page was scraped for usernames. The usernames followed the pattern of first initial last name.  Using an anonymous tipoff containing a potential password to an unknown account it was possible to gain access to the security analysts account.  Using the account it was possible to access a restricted bin containing some information.  
 2. If you were TechNova's security team, at which stage do you think you could have detected this attack? How?  
