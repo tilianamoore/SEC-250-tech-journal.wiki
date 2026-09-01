@@ -28,9 +28,9 @@ Question 6 answer Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc or Think-Collect-Practical-B
 <img width="460" height="595" alt="Screenshot 2026-08-31 105714" src="https://github.com/user-attachments/assets/3a834199-dcab-4083-aad7-1992b9f2a5e6" />
  
 Question 7 answer:  I found restricted_bin which held a few simple terminal commands     
-<img width="584" height="317" alt="Screenshot 2026-08-31 110838" src="https://github.com/user-attachments/as
-<img width="249" height="161" alt="Screenshot 2026-08-31 111021" src="https://github.com/user-attachments/assets/a297cac0-1bba-409b-a22e-02940e96a8d3" />
-sets/449c3280-6c65-47c0-a57c-d1068c893345" />
+<img width="535" height="562" alt="Screenshot 2026-08-31 105503" src="https://github.com/user-attachments/assets/33ff5604-c551-4d26-b727-fcce00f8ba14" />
+  
+<img width="249" height="161" alt="Screenshot 2026-08-31 111021" src="https://github.com/user-attachments/assets/a6e8d06b-76ae-42f9-9885-3e112d90fb6b" />
   
 Reflection  
 1. Describe the complete attack path you took from initial reconnaissance to gaining SSH access. What were the critical steps?  
