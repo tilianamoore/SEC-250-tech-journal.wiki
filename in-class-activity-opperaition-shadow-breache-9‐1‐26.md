@@ -2,6 +2,8 @@ Question 1 answer: Apache version 2.4.49 is listed in the job listing.
 <img width="1163" height="616" alt="Screenshot 2026-08-31 104906" src="https://github.com/user-attachments/assets/19031996-c483-4764-ba0e-4c59621ec6d4" />
    
 Question 2 answer part one: [CVE-2021-41773](https://nvd.nist.gov/vuln/detail/cve-2021-41773)  Is associated with issues in path traversal vulnerabilities on this apache version.  
+<img width="358" height="66" alt="Screenshot 2026-08-31 104958" src="https://github.com/user-attachments/assets/a32c9558-db25-430a-9dac-a7fc134de85c" />
+
 Question 2 answer part two: [path traversal is](https://owasp.org/www-community/attacks/Path_Traversal) a type of attack that works by changing variables with file references.  
 Question 3 answer: t1190 is the mitre ID for exploit public facing  applications.  
 Question 4 answer part one:    
