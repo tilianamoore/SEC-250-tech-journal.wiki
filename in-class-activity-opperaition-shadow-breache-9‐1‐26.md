@@ -17,6 +17,7 @@ Question 4 answer part one:
 445 is running samba  
 3306 is running mysql  
 8080 is running http
+  
 <img width="535" height="562" alt="Screenshot 2026-08-31 105503" src="https://github.com/user-attachments/assets/0f4ea20d-5d31-4f86-abb1-23e171907eef" />
   
 Question 4 answer part two: ssh or secure shell can run remote sessions.  
