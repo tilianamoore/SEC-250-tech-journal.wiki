@@ -28,9 +28,9 @@ Question 6 answer Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc or Think-Collect-Practical-B
 <img width="460" height="595" alt="Screenshot 2026-08-31 105714" src="https://github.com/user-attachments/assets/3a834199-dcab-4083-aad7-1992b9f2a5e6" />
  
 Question 7 answer:  I found restricted_bin which held a few simple terminal commands     
-Reflection 
 <img width="584" height="317" alt="Screenshot 2026-08-31 110838" src="https://github.com/user-attachments/assets/449c3280-6c65-47c0-a57c-d1068c893345" />
-
+  
+Reflection  
 1. Describe the complete attack path you took from initial reconnaissance to gaining SSH access. What were the critical steps?  
 During the initial reconnaissance phase information about the server employee contacts and names were discovered using OSINT  techniques.  Once the employee information was obtained the Github page was scraped for usernames. The usernames followed the pattern of first initial last name.  Using an anonymous tipoff containing a potential password to an unknown account it was possible to gain access to the security analysts account.  Using the account it was possible to access a restricted bin containing some information.  
 2. If you were TechNova's security team, at which stage do you think you could have detected this attack? How?  
