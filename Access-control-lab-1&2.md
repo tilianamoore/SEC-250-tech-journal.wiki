@@ -1,48 +1,48 @@
-#Screenshot Submissions  
-##Part One Screenshots  
-###Deliverable One 
+# Screenshot Submissions  
+## Part One Screenshots  
+### Deliverable One 
      
 <img width="310" height="39" alt="Screenshot 2026-09-09 095023" src="https://github.com/user-attachments/assets/52cfee47-a474-445d-b7e9-054a5262c7fa" />  
 <img width="212" height="39" alt="Screenshot 2026-09-09 095041" src="https://github.com/user-attachments/assets/24f4e6a6-6be1-419e-b48d-ef62a8ce5d40" />  
-###Deliverable Two:
+### Deliverable Two:
 <img width="750" height="499" alt="Screenshot 2026-09-09 110337" src="https://github.com/user-attachments/assets/da51e7a5-6683-45f8-a68e-a8df5371625f" />
-###Deliverable Three
+### Deliverable Three
 <img width="673" height="426" alt="Screenshot 2026-09-10 075334" src="https://github.com/user-attachments/assets/e3cd6d87-0ddf-4d9d-913c-83829cd48903" />  
 
 neighbor one being denied access to save there work, it let them edit but it wouldn't let them save their edits.  
 <img width="198" height="159" alt="Screenshot 2026-09-10 075537" src="https://github.com/user-attachments/assets/ed146bf7-d75c-41b8-876c-9723dc757f71" />   
  
 neighbor 2 was able to edit and save the file adding the stuff after the word.  
-##Part two Screenshots
-###Deliverable Two
+## Part two Screenshots
+### Deliverable Two
 <img width="594" height="73" alt="Screenshot 2026-09-10 082557" src="https://github.com/user-attachments/assets/e6801331-a8dc-42ec-b91d-3873bea59646" />
 
-###Deliverable Three
+### Deliverable Three
   
-###Deliverable Four
+### Deliverable Four
 
 # Written Submissions
 
-##Part One Written
-###Deliverable Four
-###Question One
+## Part One Written
+### Deliverable Four
+### Question One
 Why is it important to have multiple layers of access instead of relying on just one? Give a specific example from the lab.  
   
-###Question Two
+### Question Two
 When you blocked your neighbor's web access with the firewall, it was very secure… but they couldn't access your website at all. In a real business, you need to balance security with legitimate access. Describe one scenario where you might need to allow access through a firewall while still maintaining security.
     
-###Question Three
+### Question Three
 Imagine you accidentally gave a user "Full Control" permissions instead of "Read Only" on a folder containing sensitive company financial data. What could go wrong? What would be the potential consequences?  
   
-###Question Four
+### Question Four
 You created user accounts with "simple passwords for sharing purposes" in this lab. Why would this be a terrible idea in a real production environment? What should you do instead?  
   
-###Question Five
+### Question Five
 Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific.  
-##Part Two Written 
-###Deliverable One
-###Deliverable Five
+## Part Two Written 
+### Deliverable One
+### Deliverable Five
 | Time |source IP | Action | Result | Log | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 9/10/26 11:36 AM | 10.0.17.15 | logon | failure | event viewer | ID:4625 |
-###Deliverable Six
+### Deliverable Six
