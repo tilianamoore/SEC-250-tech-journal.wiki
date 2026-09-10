@@ -14,7 +14,8 @@ neighbor one being denied access to save there work, it let them edit but it wou
 neighbor 2 was able to edit and save the file adding the stuff after the word.  
 ## Part two Screenshots
 ### Deliverable Two
-  
+<img width="594" height="73" alt="Screenshot 2026-09-10 082557" src="https://github.com/user-attachments/assets/e6801331-a8dc-42ec-b91d-3873bea59646" />
+
 ### Deliverable Three
   
 ### Deliverable Four
