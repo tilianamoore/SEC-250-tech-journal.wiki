@@ -23,5 +23,18 @@ neighbor 2 was able to edit and save the file adding the stuff after the word.
 
 ## Part One Written
 ### Deliverable Four
-####Question One
-
+###Question One
+Why is it important to have multiple layers of access instead of relying on just one? Give a specific example from the lab.  
+  
+### Question Two
+When you blocked your neighbor's web access with the firewall, it was very secure… but they couldn't access your website at all. In a real business, you need to balance security with legitimate access. Describe one scenario where you might need to allow access through a firewall while still maintaining security.
+    
+### Question Three
+Imagine you accidentally gave a user "Full Control" permissions instead of "Read Only" on a folder containing sensitive company financial data. What could go wrong? What would be the potential consequences?  
+  
+### Question Four
+You created user accounts with "simple passwords for sharing purposes" in this lab. Why would this be a terrible idea in a real production environment? What should you do instead?  
+  
+### Question Five
+Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific.  
+   
