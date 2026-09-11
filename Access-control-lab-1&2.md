@@ -47,7 +47,10 @@ You created user accounts with "simple passwords for sharing purposes" in this l
 Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific.  
 ## Part Two Written 
 ### Deliverable One
-
+### Question One
+What does "Inbound connections" show for each profile (Domain, Private, Public)? What is the default behavior… block or allow?
+### Question Two
+Why might this default make sense from a security perspective?
 ### Deliverable Five
 the attack began on 9/10/26 11:18 with two failed RDP logons followed by two successful logons.  then from another address six failed attempts where made to gain access remotely before finally succeeding three times. after this they attempted to gain access to a webpage failing twice and succeeding twice they also succeeded twice.
 | Time |source IP | Action | Result | Log | Notes |
