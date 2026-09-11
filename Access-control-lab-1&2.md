@@ -21,12 +21,14 @@ neighbor 2 was able to edit and save the file adding the stuff after the word.
 ### Deliverable Two
 <img width="594" height="73" alt="Screenshot 2026-09-10 082557" src="https://github.com/user-attachments/assets/e6801331-a8dc-42ec-b91d-3873bea59646" />
 
-### Deliverable Three
+### Deliverable Three  
+<img width="613" height="375" alt="Screenshot 2026-09-11 085105" src="https://github.com/user-attachments/assets/6c4d1d9f-eab2-4361-bc76-9b326eff90b8" />
+
   
 ### Deliverable Four
+<img width="774" height="366" alt="Screenshot 2026-09-11 085208" src="https://github.com/user-attachments/assets/5db941d5-76f2-480a-95ad-268588ddd210" />
 
 # Written Submissions
-
 ## Part One Written
 ### Deliverable Four
 ### Question One
@@ -45,8 +47,9 @@ You created user accounts with "simple passwords for sharing purposes" in this l
 Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific.  
 ## Part Two Written 
 ### Deliverable One
+
 ### Deliverable Five
-the attack began on 9/10/26 11:18 with two failed RDP logons followed by two successful logons.  then from another address six failed attempts where made to gain access remotely before finally succeeding three times. after this they attempted to gain access to a webpage failing twice and succeeding twice.
+the attack began on 9/10/26 11:18 with two failed RDP logons followed by two successful logons.  then from another address six failed attempts where made to gain access remotely before finally succeeding three times. after this they attempted to gain access to a webpage failing twice and succeeding twice they also succeeded twice.
 | Time |source IP | Action | Result | Log | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 9/10/26 11:18 AM | 127.0.0.1 | logon | failure | event viewer | ID:4625 |
