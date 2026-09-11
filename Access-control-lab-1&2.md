@@ -32,19 +32,32 @@ neighbor 2 was able to edit and save the file adding the stuff after the word.
 ## Part One Written
 ### Deliverable Four
 ### Question One
-Why is it important to have multiple layers of access instead of relying on just one? Give a specific example from the lab.  
+Why is it important to have multiple layers of access instead of relying on just one? Give a specific example from the lab.    
   
+Its important to have multiple levels of access control to control who has access to a given system for example the cyber test folder permissions granted to my partners where different.  my first partner had read write access to the file and my second partner only had read access.  By implementing these controls it prevented partner two from editing the important file well partner one who was supposed to be able to was able to do so.  in another level we used RDP restrictions and IP blocks to prevent the two partners from gaining access with one partner being blocked using the IP and the other not being blocked in this way.  
+
 ### Question Two
-When you blocked your neighbor's web access with the firewall, it was very secure… but they couldn't access your website at all. In a real business, you need to balance security with legitimate access. Describe one scenario where you might need to allow access through a firewall while still maintaining security.
-    
+When you blocked your neighbor's web access with the firewall, it was very secure… but they couldn't access your website at all. In a real business, you need to balance security with legitimate access. Describe one scenario where you might need to allow access through a firewall while still maintaining security.  
+  
+If the page had important information but we still didn't want to grant public list we could implement a block for all IPs and create an allow list so that the people who needed the information would be given access. another way to add just a little bit of a more secure connection would be by implementing HTTPS which is more secure and doesn't work using as a basis plaintext.  
+
 ### Question Three
+
 Imagine you accidentally gave a user "Full Control" permissions instead of "Read Only" on a folder containing sensitive company financial data. What could go wrong? What would be the potential consequences?  
   
+There are a number of potential issues with this. First being that they now have access to the company's finance and are able to edit everything within that folder, if they delete or add anything to it it could lead to massive issues down the road.  second is that they can steal that information and sell it. third they just don't need and shouldn't have that level off access. 
+
 ### Question Four
+
 You created user accounts with "simple passwords for sharing purposes" in this lab. Why would this be a terrible idea in a real production environment? What should you do instead?  
   
+This would allow any attackers easy access and they could crack the password for RDP far more easily as well as a few other points of compromise using the accounts credentials.  These accounts should have minimal control and strong passwords on a rotating basis.  
+
 ### Question Five
+
 Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific.  
+  
+I frequently use the steam store and launcher on my laptop
 ## Part Two Written 
 ### Deliverable One
 ### Question One
