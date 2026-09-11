@@ -49,8 +49,10 @@ Think about a website or online service you use regularly. Identify at least TWO
 ### Deliverable One
 ### Question One
 What does "Inbound connections" show for each profile (Domain, Private, Public)? What is the default behavior… block or allow?
+  
 ### Question Two
-Why might this default make sense from a security perspective?
+Why might this default make sense from a security perspective?  
+
 ### Deliverable Five
 the attack began on 9/10/26 11:18 with two failed RDP logons followed by two successful logons.  then from another address six failed attempts where made to gain access remotely before finally succeeding three times. after this they attempted to gain access to a webpage failing twice and succeeding twice they also succeeded twice.
 | Time |source IP | Action | Result | Log | Notes |
@@ -74,3 +76,13 @@ the attack began on 9/10/26 11:18 with two failed RDP logons followed by two suc
 | 9/10/26 3:38 PM | 10.17.0.15 | HTTP GET web1.html | IIS log | status code 404 |
 
 ### Deliverable Six
+### Question One
+What activity shows up in IIS logs but NOT in Event Viewer?
+### Question Two
+What activity shows up in Event Viewer but NOT in IIS logs?
+### Question Three
+Which neighbor's blocked web attempts appear in your logs? Why?
+### Question Four
+If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?
+### Question Five
+How many failed login attempts before you'd investigate?
