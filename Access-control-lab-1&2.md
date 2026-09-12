@@ -57,15 +57,18 @@ This would allow any attackers easy access and they could crack the password for
 
 Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific.  
   
-I frequently use the steam store and launcher on my laptop
+I frequently use the steam store and launcher on my laptop to run and purchase games and my card is stored on the store so as far as end user logon goes I know multi factor authentication is implemented as an account security feature.  I'd also expect that my financial data like my purchase history and card information is only accessible by a few people in the finance department and maybe purchase history is accessible to the help team if something goes wrong with a purchase.  I'd say either RBAC or ABAC are the primary protections for my financial data. I'd also expect this data to require an encryption key to be accessed.   
+
 ## Part Two Written 
 ### Deliverable One
 ### Question One
 What does "Inbound connections" show for each profile (Domain, Private, Public)? What is the default behavior… block or allow?
   
-### Question Two
+the default behavior for inbound connections in all three is that any connections not matching any of the rules are blocked. 
+### Question Two  
 Why might this default make sense from a security perspective?  
-
+  
+allowing any connections that don't meet any of the rules configured to allow them could potentially allow attackers easy access to a system. it just creates vulnerabilities all around.  
 ### Deliverable Five
 the attack began on 9/10/26 11:18 with two failed RDP logons followed by two successful logons.  then from another address six failed attempts where made to gain access remotely before finally succeeding three times. after this they attempted to gain access to a webpage failing twice and succeeding twice they also succeeded twice.
 | Time |source IP | Action | Result | Log | Notes |
