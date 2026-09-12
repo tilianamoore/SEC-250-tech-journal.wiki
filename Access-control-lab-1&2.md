@@ -93,12 +93,23 @@ the attack began on 9/10/26 11:18 with two failed RDP logons followed by two suc
 
 ### Deliverable Six
 ### Question One
-What activity shows up in IIS logs but NOT in Event Viewer?
+What activity shows up in IIS logs but NOT in Event Viewer?  
+   
+the attempts to access the webpage showed up in the IIS logs but not in the event viewer.  
+
 ### Question Two
-What activity shows up in Event Viewer but NOT in IIS logs?
+What activity shows up in Event Viewer but NOT in IIS logs?  
+  
+attempted RPD logins and other system information shows up in event viewer but not in the IIS logs.  
 ### Question Three
-Which neighbor's blocked web attempts appear in your logs? Why?
+Which neighbor's blocked web attempts appear in your logs? Why?  
+  
+neighbor two appears in my logs because I specifically restricted access from their IP address.  
 ### Question Four
-If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?
+If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?  
+  
+It would likely indicate a brute force attack or a similar issue.  
 ### Question Five
-How many failed login attempts before you'd investigate?
+How many failed login attempts before you'd investigate?  
+  
+I would say that two is where I would start investigating.
