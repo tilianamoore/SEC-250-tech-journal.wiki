@@ -130,7 +130,8 @@ Treating user input as data rather than executable code is the most important pi
 
 # Challenge 9: Denial of Service (Quit the Server)  
 ## Screenshots of the quit server option and the page that follows  
-<img width="678" height="598" alt="Screenshot_20260920_003241" src="https://github.com/user-attachments/assets/d2ac4304-8553-4dee-8f36-da6ebb7e973d" />
+ 
+<img width="678" height="598" alt="Screenshot_20260920_003241" src="https://github.com/user-attachments/assets/d2ac4304-8553-4dee-8f36-da6ebb7e973d" />  
 
 
 
