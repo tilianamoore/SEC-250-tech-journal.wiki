@@ -1,8 +1,12 @@
-# Challenge 1 file upload XSS
-## Screenshot of link for file
+# Challenge 1 file upload XSS  
+## Screenshot of link for file  
+  
 <img width="682" height="47" alt="Screenshot_20260920_002252" src="https://github.com/user-attachments/assets/36e4c739-6768-4a27-995c-d40c495a44eb" />   
+  
 ## Screenshot of pop up alert  
+  
 <img width="682" height="235" alt="Screenshot_20260920_002345" src="https://github.com/user-attachments/assets/46f747f7-c9f5-4f3b-8d1e-b1c1a381c821" />  
+  
 ## Reflection questions  
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))  
 A05:2025 Injection both fit XSS in this case as the attack is being used to bypass restrictions that should prevent the users account information from appearing on a secure website.  
